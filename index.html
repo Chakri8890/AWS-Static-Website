@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My First AWS Project</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Comic Sans MS', cursive;
+    background: linear-gradient(to right, #87CEEB, #FFDEE9);
+}
+
+/* Header */
+header {
+    background: #ff6f61;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 5px solid #000;
+}
+
+/* Cartoon Card */
+.card {
+    background: #fff8dc;
+    width: 300px;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 5px 5px 0 #000;
+    text-align: center;
+    border: 2px solid black;
+}
+
+/* Cartoon Button */
+button {
+    background: #ffcc00;
+    border: 2px solid #000;
+    border-radius: 12px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 3px 3px 0 #000;
+}
+
+button:hover {
+    background: #ff9900;
+}
+
+/* Cartoon Circle (face) */
+.face {
+    width: 100px;
+    height: 100px;
+    background: yellow;
+    border-radius: 50%;
+    margin: 20px auto;
+    border: 3px solid black;
+    position: relative;
+}
+
+.eye {
+    width: 10px;
+    height: 10px;
+    background: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 30px;
+}
+
+.eye.left { left: 25px; }
+.eye.right { right: 25px; }
+
+.mouth {
+    width: 40px;
+    height: 20px;
+    border-bottom: 3px solid black;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 20px;
+    left: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Welcome to My AWS Project</h1>
+</header>
+
+<div class="card">
+
+    <div class="face">
+        <div class="eye left"></div>
+        <div class="eye right"></div>
+        <div class="mouth"></div>
+    </div>
+
+    <h2>Hello 👋</h2>
+    <p>This is a fun cartoon-style web page!</p>
+
+    <button onclick="alert('I LOVE YOU 😊')">Click Me</button>
+
+</div>
+
+</body>
+</html>
